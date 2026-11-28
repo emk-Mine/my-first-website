@@ -23,10 +23,55 @@ const products = [
     },
 
     {
+        name: "Northmead Lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (253).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Munali Lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (255).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
         name: "Ndola",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product (246).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "New Kasama Lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (254).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "libala south Lsk",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (256).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Garden House Lsk",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (257).jpg",
         location: "Lusaka",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
@@ -45,6 +90,15 @@ const products = [
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product (250).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Garden house LSK",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (258).jpg",
         location: "Lusaka",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
@@ -72,6 +126,15 @@ const products = [
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product (251).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Garden house LSK",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (259).jpg",
         location: "Lusaka",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
@@ -1816,8 +1879,26 @@ const products = [
         location: "Rhodes park lusaka",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
+
+    {
+        name: "location Lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (241).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Chilenje Lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (249).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
     
-      {
+    {
         name: "location Lusaka",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
@@ -2002,9 +2083,9 @@ const products = [
 const featuredProducts = [
       {
         productNumber: "100",
-        name: "zed vides whatsapp",
+        name: "Abana 2pin ku.. whatsapp",
         price: 35,
-        image: "images/Photo (1).jpg",
+        image: "images/photo (2).jpg",
         location: "Zambia",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -2029,18 +2110,18 @@ const featuredProducts = [
 
     {
         productNumber: "100",
-        name: "Abana 2pin whatsapp",
+        name: "Sexy girls LSK whatsapp",
         price: 35,
-        image: "images/Photo (4).jpg",
+        image: "images/photo (5).jpg",
         location: "Zambia",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
     {
         productNumber: "10.1",
-        name: "Hookup party",
+        name: "Nasty zed whatsapp",
         price: 35,
-        image: "images/Photo (5).jpg",
+        image: "images/photo (7).jpg",
         location: "Lusaka",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -2068,15 +2149,6 @@ const featuredProducts = [
         name: "Zed Queens Group",
         price: 35,
         image: "images/Photo (8).jpg",
-        location: "Zambia",
-        link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Group"
-    },
-
-    {
-        productNumber: "101",
-        name: "Groups by zile",
-        price: 35,
-        image: "images/Photo (9).jpg",
         location: "Zambia",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
