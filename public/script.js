@@ -2081,11 +2081,11 @@ const products = [
 
 
 const featuredProducts = [
-      {
+    {
         productNumber: "100",
         name: "Abana 2pin ku.. whatsapp",
         price: 35,
-        image: "images/photo (2).jpg",
+        image: "images/photo  (2).jpg",
         location: "Zambia",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -2110,9 +2110,9 @@ const featuredProducts = [
 
     {
         productNumber: "100",
-        name: "Sexy girls LSK whatsapp",
+        name: "Sexy LSK whatsapp",
         price: 35,
-        image: "images/photo (5).jpg",
+        image: "images/photo  (5).jpg",
         location: "Zambia",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -2121,7 +2121,7 @@ const featuredProducts = [
         productNumber: "10.1",
         name: "Nasty zed whatsapp",
         price: 35,
-        image: "images/photo (7).jpg",
+        image: "images/photo  (7).jpg",
         location: "Lusaka",
         link: "https://wa.me/260765866709?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
