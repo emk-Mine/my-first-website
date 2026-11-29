@@ -2083,7 +2083,7 @@ const products = [
 const featuredProducts = [
     {
         productNumber: "100",
-        name: "Abana 2pin ku.. whatsapp",
+        name: "Abana 2pin ku..",
         price: 35,
         image: "images/photo  (2).jpg",
         location: "Zambia",
