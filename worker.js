@@ -10,16 +10,20 @@ const LENCO_STATUS_URL =
 export default {
     async fetch(request, env) {
         const url = new URL(request.url);
-
         if (url.pathname === "/check-ip") {
-  const response = await fetch("https://api4.ipify.org");
-  const ip = await response.text();
+  const response = await fetch("https://api4.ipify.org", {
+    headers: {
+      "Cache-Control": "no-cache"
+    }
+  });
 
-  return new Response(ip, {
-    headers: { "Content-Type": "text/plain" }
+  return new Response(await response.text(), {
+    headers: {
+      "Content-Type": "text/plain",
+      "Cache-Control": "no-store"
+    }
   });
 }
-
         // ==============================
         // INITIATE MOBILE MONEY PAYMENT
         // ==============================
