@@ -12,7 +12,7 @@ export default {
         const url = new URL(request.url);
 
         if (url.pathname === "/check-ip") {
-  const response = await fetch("https://api.ipify.org");
+  const response = await fetch("https://api4.ipify.org");
   const ip = await response.text();
 
   return new Response(ip, {
