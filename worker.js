@@ -11,6 +11,15 @@ export default {
     async fetch(request, env) {
         const url = new URL(request.url);
 
+        if (url.pathname === "/check-ip") {
+  const response = await fetch("https://api.ipify.org");
+  const ip = await response.text();
+
+  return new Response(ip, {
+    headers: { "Content-Type": "text/plain" }
+  });
+}
+
         // ==============================
         // INITIATE MOBILE MONEY PAYMENT
         // ==============================
