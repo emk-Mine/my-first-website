@@ -302,15 +302,6 @@ const products = [
     },
 
     {
-        name: "Monze or Ndola",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (193).jpg",
-        location: "Monze Ndola",
-        link: "https://wa.me/260766892848?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
         name: "Chingola",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
