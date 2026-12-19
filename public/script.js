@@ -2065,76 +2065,84 @@ const products = [
 const featuredProducts = [
     {
         productNumber: "100",
-        name: "Abana 2pin ku..",
+        name: "Ifiabakulu Grou..",
         price: 35,
-        image: "images/photo  (2).jpg",
+        image: "images/photo (1).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
     {
         productNumber: "100",
-        name: "Zed trending stories",
+        name: "Nasty Zed Grou.",
         price: 35,
-        image: "images/Photo (2).jpg",
+        image: "images/photo (2).jpg",
         location: "Lusaka Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
     {
         productNumber: "101",
-        name: "Punani very sweet",
+        name: "Punani very swe..",
         price: 35,
-        image: "images/Photo (3).jpg",
+        image: "images/photo (3).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
     {
         productNumber: "100",
-        name: "Sexy LSK whatsapp",
+        name: "Zed Queens Grou.",
         price: 35,
-        image: "images/photo  (5).jpg",
+        image: "images/photo (4).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
     {
         productNumber: "10.1",
-        name: "Nasty zed whatsapp",
+        name: "Connections & trend..",
         price: 35,
-        image: "images/photo  (7).jpg",
+        image: "images/photo (5).jpg",
         location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
     {
         productNumber: "102",
-        name: "Ifyabakulu whatsapp ",
+        name: "Meet & f--k zm",
         price: 35,
-        image: "images/Photo (6).jpg",
+        image: "images/photo (6).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
     {
         productNumber: "102",
-        name: "Bakulu telegram ",
+        name: "Zed Queens Grou.. ",
         price: 20,
-        image: "images/Photo (7).jpg",
+        image: "images/photo (7).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
     {
         productNumber: "101",
-        name: "Zed Queens Group",
+        name: "Zed trending stori.",
         price: 35,
-        image: "images/Photo (8).jpg",
+        image: "images/photo (9).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
+    {
+        productNumber: "101",
+        name: "Party after party..",
+        price: 35,
+        image: "images/photo (10).jpg",
+        location: "Zambia",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
+    },
 ];
 
 
