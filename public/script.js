@@ -2077,7 +2077,7 @@ const featuredProducts = [
         name: "Nasty Zed Grou.",
         price: 35,
         image: "images/photo (2).jpg",
-        location: "Lusaka Zambia",
+        location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
@@ -2104,7 +2104,7 @@ const featuredProducts = [
         name: "Connections & trend..",
         price: 35,
         image: "images/photo (5).jpg",
-        location: "Lusaka",
+        location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
