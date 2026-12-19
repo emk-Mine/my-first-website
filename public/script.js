@@ -2073,7 +2073,7 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "100",
+        productNumber: "102",
         name: "Nasty Zed Grou.",
         price: 35,
         image: "images/photo (2).jpg",
@@ -2082,7 +2082,7 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "101",
+        productNumber: "103",
         name: "Punani very swe..",
         price: 35,
         image: "images/photo (3).jpg",
@@ -2091,7 +2091,7 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "100",
+        productNumber: "104",
         name: "Zed Queens Grou.",
         price: 35,
         image: "images/photo (4).jpg",
@@ -2100,7 +2100,7 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "10.1",
+        productNumber: "105",
         name: "Connections & trend..",
         price: 35,
         image: "images/photo (5).jpg",
@@ -2109,7 +2109,7 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "102",
+        productNumber: "106",
         name: "Meet & f--k zm",
         price: 35,
         image: "images/photo (6).jpg",
@@ -2118,7 +2118,7 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "102",
+        productNumber: "107",
         name: "Zed Queens Grou.. ",
         price: 20,
         image: "images/photo (7).jpg",
@@ -2127,7 +2127,7 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "101",
+        productNumber: "108",
         name: "Zed trending stori.",
         price: 35,
         image: "images/photo (9).jpg",
@@ -2136,7 +2136,7 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "101",
+        productNumber: "109",
         name: "Party after party..",
         price: 35,
         image: "images/photo (10).jpg",
