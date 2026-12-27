@@ -14,15 +14,6 @@ const products = [
     },
 
     {
-        name: "Chalala lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (179).jpg",
-        location: "Chalala",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
         name: "Mtendere lusaka",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
