@@ -4,182 +4,11 @@
 ========================================================= */
 
 const products = [ 
-    {
-        name: "Kamwala south lusaka",
+     {
+        name: "Chilenge Lusaka",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (240).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Lusaka Roma",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (133).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Northmead Lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (253).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Munali Lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (255).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Ndola",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (246).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "New Kasama Lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (254).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "libala south Lsk",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (256).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Garden House Lsk",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (257).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Garden house",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (235).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Luanshya",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product(234).jpg",
-        location: "Luanshya",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "SOS lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (250).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Garden house LSK",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (258).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Kamwala south lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (173).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-    
-    {
-        name: "Chongwe lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (175).jpg",
-        location: "Chongwe",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Kamwala south LSK",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (251).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Garden house LSK",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (259).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Ride way lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (171).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Barastone lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (189).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "lsk Chamba vally",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (234).jpg",
-        location: "Chamba vally",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "lsk Chelston",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (236).jpg",
+        image: "images/Product57.jpg",
         location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
@@ -208,15 +37,6 @@ const products = [
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product37.jpg",
         location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Mtendere lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (194).jpg",
-        location: "lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
 
@@ -284,15 +104,6 @@ const products = [
     },
 
     {
-        name: "Kamwala South",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (192).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
         name: "Chalala",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
@@ -329,28 +140,10 @@ const products = [
     },
 
     {
-        name: "lusaka ngombe",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (242).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
         name: "foxdale lusaka",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product (244).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Lusaka west",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (239).jpg",
         location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
@@ -370,24 +163,6 @@ const products = [
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product (159).jpg",
         location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Kafue ",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (245).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Mtendere lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (195).jpg",
-        location: "lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
 
@@ -468,15 +243,6 @@ const products = [
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product (163).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Lusaka mtendere",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (122).jpg",
         location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
@@ -871,15 +637,6 @@ const products = [
     },
 
     {
-        name: "Kasama",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (77).jpg",
-        location: "Kasama",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
         name: "Lusaka Kafue",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
@@ -903,15 +660,6 @@ const products = [
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product (205).jpg",
         location: "Kalingalinga",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "6miles Lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product59.jpg",
-        location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
 
@@ -1033,11 +781,38 @@ const products = [
     },
 
     {
-        name: "Chilenge Lusaka",
+        name: "Lusaka Garden house",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product57.jpg",
+        image: "images/Product(218).jpg",
+        location: "lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+     {
+        name: "location lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product31.jpg",
         location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+      {
+        name: "Chipate Eastern",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product35.jpg",
+        location: "Chipata eastern",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+    
+    {
+        name: "lusaka town",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product29.jpg",
+        location: "lusaka town",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
 
@@ -1114,6 +889,159 @@ const products = [
     },
     
     {
+        name: "Kamwala south lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (240).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Lusaka Roma",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (133).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Northmead Lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (253).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Munali Lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (255).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Ndola",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (246).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "New Kasama Lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (254).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "libala south Lsk",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (256).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Garden House Lsk",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (257).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Garden house",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (235).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Luanshya",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product(234).jpg",
+        location: "Luanshya",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "SOS lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (250).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Garden house LSK",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (258).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Kamwala south lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (173).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Kamwala south LSK",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (251).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Garden house LSK",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (259).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "Ride way lusaka",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (171).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
+        name: "lsk Chelston",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product (236).jpg",
+        location: "Lusaka",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+    {
         name: "Lusaka Barastone",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
@@ -1157,17 +1085,6 @@ const products = [
         location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
-
-    
-    {
-        name: "Chilenge South lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (90).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
     
     {
         name: "Kamwala south lusaka",
@@ -1210,15 +1127,6 @@ const products = [
         price: 50,
         description: "K 50 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product55.jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "lusaka makeni",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (75).jpg",
         location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
@@ -1665,15 +1573,6 @@ const products = [
     },
 
     {
-        name: "Luanshya",
-        price: 50,
-        description: "K 50 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product56.jpg",
-        location: "Luanshya",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
         name: "Kitwe",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
@@ -1701,20 +1600,56 @@ const products = [
     },
 
     {
-        name: "lusaka johnlang",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product(217).jpg",
-        location: "lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
         name: "Kitwe",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product(216).jpg",
         location: "Kitwe",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+      {
+        name: "Kitwe",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product11.jpg",
+        location: "Kitwe",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+     {
+        name: "Lsk Kamwala south",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product12.jpg",
+        location: "Lusaka kamwala south",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+     {
+        name: "lsk Garden house ",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product13.jpg",
+        location: "Lusaka garden house",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+     {
+        name: "Ndola kansanshi",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product14.jpg",
+        location: "Ndola kansanshi",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
+    },
+
+     {
+        name: "lsk garden house",
+        price: 40,
+        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
+        image: "images/Product15.jpg",
+        location: "Lusaka garden house",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
 
@@ -1736,15 +1671,6 @@ const products = [
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
 
-     {
-        name: "location lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product33.jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
     {
         name: "Kapiri",
         price: 40,
@@ -1760,51 +1686,6 @@ const products = [
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product(213).jpg",
         location: "lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Lusaka Garden house",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product(218).jpg",
-        location: "lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Lusaka Kamwala south",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product(219).jpg",
-        location: "lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-     {
-        name: "location lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product31.jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-      {
-        name: "Chipate Eastern",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product35.jpg",
-        location: "Chipata eastern",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-    
-    {
-        name: "lusaka town",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product29.jpg",
-        location: "lusaka town",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
     
@@ -1876,15 +1757,6 @@ const products = [
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product (249).jpg",
-        location: "Lusaka",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-    
-    {
-        name: "location Lusaka",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product23.jpg",
         location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
@@ -1967,51 +1839,6 @@ const products = [
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product10.jpg",
         location: "solwezi",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-     {
-        name: "Kitwe",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product11.jpg",
-        location: "Kitwe",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-     {
-        name: "Lsk Kamwala south",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product12.jpg",
-        location: "Lusaka kamwala south",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-     {
-        name: "lsk Garden house ",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product13.jpg",
-        location: "Lusaka garden house",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-     {
-        name: "Ndola kansanshi",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product14.jpg",
-        location: "Ndola kansanshi",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-     {
-        name: "lsk garden house",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product15.jpg",
-        location: "Lusaka garden house",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
 
