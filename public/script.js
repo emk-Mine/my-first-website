@@ -1975,7 +1975,7 @@ const featuredProducts = [
         productNumber: "102",
         name: "Nasty Zed Grou.",
         price: 35,
-        image: "images/Photo (2).jpg",
+        image: "images/photo (2).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -1984,7 +1984,7 @@ const featuredProducts = [
         productNumber: "103",
         name: "Punani very swe..",
         price: 35,
-        image: "images/Photo (3).jpg",
+        image: "images/photo (3).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -2011,7 +2011,7 @@ const featuredProducts = [
         productNumber: "106",
         name: "Meet & f--k zm",
         price: 35,
-        image: "images/Photo (6).jpg",
+        image: "images/photo (6).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -2020,7 +2020,7 @@ const featuredProducts = [
         productNumber: "107",
         name: "Zed Queens Grou.. ",
         price: 20,
-        image: "images/Photo (7).jpg",
+        image: "images/photo (7).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
