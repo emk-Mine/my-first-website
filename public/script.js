@@ -1973,9 +1973,27 @@ const featuredProducts = [
 
     {
         productNumber: "102",
+        name: "CP video Only.",
+        price: 35,
+        image: "images/photo (12).jpg",
+        location: "Zambia",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
+    },
+
+    {
+        productNumber: "102",
         name: "Nasty Zed Grou.",
         price: 35,
         image: "images/photo (2).jpg",
+        location: "Zambia",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
+    },
+
+    {
+        productNumber: "102.1",
+        name: "Sex story & gist.",
+        price: 35,
+        image: "images/photo (16).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -1990,10 +2008,55 @@ const featuredProducts = [
     },
 
     {
+        productNumber: "102",
+        name: "Everywher you go.",
+        price: 35,
+        image: "images/photo (18).jpg",
+        location: "Zambia",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
+    },
+
+    {
+        productNumber: "103.1",
+        name: "Love at first si.",
+        price: 35,
+        image: "images/photo (14).jpg",
+        location: "Zambia",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
+    },
+
+    {
+        productNumber: "102",
+        name: "Trending Videos.",
+        price: 35,
+        image: "images/photo (19).jpg",
+        location: "Zambia",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
+    },
+
+    {
         productNumber: "104",
         name: "Zed Queens Grou.",
         price: 35,
         image: "images/photo (4).jpg",
+        location: "Zambia",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
+    },
+
+    {
+        productNumber: "102",
+        name: "sugar mommy connect.",
+        price: 35,
+        image: "images/photo (15).jpg",
+        location: "Zambia",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
+    },
+
+    {
+        productNumber: "104.1",
+        name: "International Adults .",
+        price: 35,
+        image: "images/photo (11).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -2012,6 +2075,15 @@ const featuredProducts = [
         name: "Meet & f--k zm",
         price: 35,
         image: "images/photo (6).jpg",
+        location: "Zambia",
+        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
+    },
+
+    {
+        productNumber: "102",
+        name: "Adult secrets.",
+        price: 35,
+        image: "images/photo (21).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
