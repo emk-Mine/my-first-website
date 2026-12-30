@@ -5,7 +5,7 @@
 
 const products = [ 
      {
-        name: "Chilenge Lusaka",
+        name: "Chilenge lusaka",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product57.jpg",
