@@ -3,12 +3,12 @@
    PRODUCTS
 ========================================================= */
 
-const products = [ 
-     {
-        name: "Chilenge lusaka",
+const products = [  
+    {
+        name: "Ndola",
         price: 40,
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product57.jpg",
+        image: "images/Product (81).jpg",
         location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
@@ -903,15 +903,6 @@ const products = [
         description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
         image: "images/Product (131).jpg",
         location: "Chingola",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
-    },
-
-    {
-        name: "Ndola",
-        price: 40,
-        description: "K 40 is connection fee, you will have to negotiate with our client ( k 600 starting).",
-        image: "images/Product (81).jpg",
-        location: "Lusaka",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Connection"
     },
 
@@ -1962,20 +1953,21 @@ const products = [
 
 
 const featuredProducts = [
-    {
-        productNumber: "100",
-        name: "Ifiabakulu Grou..",
+
+     {
+        productNumber: "109",
+        name: "Central Province..",
         price: 35,
-        image: "images/photo (1).jpg",
+        image: "images/photo (20).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
 
     {
-        productNumber: "102",
-        name: "CP video Only.",
+        productNumber: "100",
+        name: "Ifiabakulu Grou..",
         price: 35,
-        image: "images/photo (12).jpg",
+        image: "images/photo (1).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -1999,26 +1991,8 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "103",
-        name: "Punani very swe..",
-        price: 35,
-        image: "images/photo (3).jpg",
-        location: "Zambia",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
-    },
-
-    {
-        productNumber: "102",
-        name: "Everywher you go.",
-        price: 35,
-        image: "images/photo (18).jpg",
-        location: "Zambia",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
-    },
-
-    {
         productNumber: "103.1",
-        name: "Love at first si.",
+        name: "Zed Vibes.",
         price: 35,
         image: "images/photo (14).jpg",
         location: "Zambia",
@@ -2036,7 +2010,7 @@ const featuredProducts = [
 
     {
         productNumber: "104",
-        name: "Zed Queens Grou.",
+        name: "Zed Queens.",
         price: 35,
         image: "images/photo (4).jpg",
         location: "Zambia",
@@ -2048,15 +2022,6 @@ const featuredProducts = [
         name: "sugar mom con.",
         price: 35,
         image: "images/photo (15).jpg",
-        location: "Zambia",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
-    },
-
-    {
-        productNumber: "104.1",
-        name: "International Adults .",
-        price: 35,
-        image: "images/photo (11).jpg",
         location: "Zambia",
         link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
     },
@@ -2080,26 +2045,8 @@ const featuredProducts = [
     },
 
     {
-        productNumber: "102",
-        name: "Adult secrets.",
-        price: 35,
-        image: "images/photo (21).jpg",
-        location: "Zambia",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
-    },
-
-    {
-        productNumber: "107",
-        name: "Zed Queens Grou.. ",
-        price: 20,
-        image: "images/photo (7).jpg",
-        location: "Zambia",
-        link: "https://wa.me/260968025322?text=Hello%20I%20just%20paid%20for%20a%20Group"
-    },
-
-    {
         productNumber: "108",
-        name: "Zed trending stori.",
+        name: "trending stori.",
         price: 35,
         image: "images/photo (9).jpg",
         location: "Zambia",
